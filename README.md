@@ -1,3 +1,42 @@
+# LabGuard: Misi Laboratorium Aman
+
+Pengembangan desktop **Unity 6000.6.0f1** untuk Adrian Firmansyah (2510511015). Tersedia latihan keselamatan tiga misi dan lima modul praktikum UTS. Lingkungan diadaptasi dari scene laboratorium proyek asal; scene lama tetap tersedia.
+
+## Jalankan
+
+1. Buka proyek ini dengan Unity **6000.6.0f1**, tunggu impor selesai.
+2. Buka **`Assets/UASLabSafety/Scenes/Lab_Utama.unity`**, lalu tekan **Play**.
+3. Pilih **Mulai Latihan Keselamatan** atau **Praktikum UTS**. Papan dapat dipilih dengan Alt + mouse, titik bidik, klik kiri; tombol pointer juga tersedia.
+
+Scene, prefab dan konfigurasi sudah disertakan; tidak perlu memasang referensi Inspector. `Tools > Lab Safety > Build UAS Scene` membuka dan memvalidasi scene yang sudah ada, atau menghasilkan scene bila belum ada. Tidak menimpa scene yang sudah diedit. `Validate UAS Scene` mengecek wiring dasar. Daftar Build Settings mempertahankan indeks scene legacy; untuk memainkan pengembangan ini buka Lab_Utama secara eksplisit.
+
+Build Windows lokal tersedia di **`Builds/LabGuard/LabGuard.exe`** (folder build tidak diunggah ke Git). Untuk membuatnya ulang, pilih **Tools > Lab Safety > Build Windows Player**; menu ini membangun Lab_Utama sebagai scene awal tanpa mengubah indeks scene legacy. [Catatan validasi](docs/VALIDASI.md) membedakan tes otomatis, build, render, dan bagian yang masih perlu diperiksa langsung.
+
+| Kontrol | Fungsi |
+|---|---|
+| Alt + mouse | Arah pandang desktop |
+| Klik kiri | Pilih menu, kenakan kacamata, periksa APAR |
+| F | Ambil/lepas benda dalam 2 m dan tanpa penghalang |
+| L | Tukar teleport (bawaan) / smooth |
+| T | Teleport ke lantai yang dibidik, maks. 6 m; lepaskan benda dulu |
+| WASD | Gerak dalam mode smooth |
+| Q / E | Snap turn 45° |
+| R | Reset posisi benda tanpa mengulang latihan |
+| Esc | Jeda / kembali dari modul |
+| Tab | Sembunyikan/tampilkan panel praktikum |
+| Panah atas/bawah | Tekan/tarik proxy dalam modul haptics |
+| J / K | Simulasikan dorong/angkat pada modul gestur |
+
+Latihan: kenakan APD, tempatkan botol A di zona A, tabung tegak pada dudukan, periksa APAR, kosongkan jalur keluar. Lima objektif ×20 poin, kesalahan -5 dengan cooldown. Hasil menampilkan kelengkapan terpisah dari penalti; tombol Ulangi mereset state. Volume tersedia dalam menu bantuan/jeda. Ini latihan virtual, bukan SOP penanganan bahan kimia atau kebakaran.
+
+Praktikum menyediakan pose/input/mikrofon RMS nyata, off-axis/toe-in, pseudo-haptics tiga kekakuan, viewer/object tracking dengan tiga filter dan pengukuran respons 90%, serta gestur relatif kepala dan locomotion. Mikrofon perlu diaktifkan lewat tombol dan izin sistem. Hasil pembandingan diekspor ke `Application.persistentDataPath/LabGuardResults` (lokasi ditulis di Console).
+
+Lihat [pemetaan implementasi dan lisensi](docs/IMPLEMENTASI.md), [tes Play Mode](docs/playmode-tests.md), [data tracking aktual](docs/tracking-actual.csv) dan [data gestur aktual](docs/gestures-actual.csv). Pengujian otomatis tidak mengklaim mikrofon fisik, input manusia, kenyamanan, headset atau Android sudah diuji. Pemberitahuan paket/komponen legacy dibahas di catatan pengujian.
+
+---
+
+## Dokumentasi proyek asal (historis)
+
 # Laboratory-Simulator
 A virtual reality laboratory simulator. The simulation consist of 3 subjects, for physics, biology, and chemistry. Each subject has 3 different types of experiment that you have to complete before going to the next experiment of the selected subject.
 

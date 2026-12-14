@@ -1,0 +1,4 @@
+filter,noise_m,interval_ms,samples,mean_error_mm,jitter_rms_mm,response90_ms
+Tanpa,0.006,10,400,5.768,5.972,10.0
+Sedang,0.006,10,400,3.666,2.329,80.0
+Berat,0.006,10,400,8.699,0.983,370.0

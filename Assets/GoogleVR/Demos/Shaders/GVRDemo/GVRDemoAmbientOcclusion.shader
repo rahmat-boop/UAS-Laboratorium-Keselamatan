@@ -32,7 +32,8 @@ Shader "GoogleVR/Demos/Unlit/GVRDemo AmbientOcclusion"
       #pragma fragment frag
 
       #include "UnityCG.cginc"
-      #include "../../../Distortion/GvrDistortion.cginc"
+      // Legacy distortion include is absent from this distribution.
+      // Desktop Unity 6 uses the standard clip-space transform; no headset distortion claimed.
 
       struct appdata {
         float4 vertex : POSITION;
@@ -51,11 +52,7 @@ Shader "GoogleVR/Demos/Unlit/GVRDemo AmbientOcclusion"
       v2f vert (appdata v) {
         v2f o;
 
-        #if SHADER_API_MOBILE
-        o.vertex = undistortVertex(v.vertex);
-        #else
         o.vertex = UnityObjectToClipPos(v.vertex);
-        #endif  // SHADER_API_MOBILE
 
         o.uv = TRANSFORM_TEX(v.uv, _MainTex);
         return o;

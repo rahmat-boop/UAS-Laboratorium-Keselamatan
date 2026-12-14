@@ -1,0 +1,6 @@
+Unity 6000.6.0f1
+Target: Windows x64 Development
+Scene: Assets/UASLabSafety/Scenes/Lab_Utama.unity
+Result: Succeeded
+Errors: 0
+Warnings: 110

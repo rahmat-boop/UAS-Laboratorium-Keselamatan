@@ -1,12 +1,15 @@
 fileFormatVersion: 2
 guid: eb0b9a42141e349a6a47f93165aeca3f
-timeCreated: 1462046662
-licenseType: Pro
 PluginImporter:
-  serializedVersion: 1
+  externalObjects: {}
+  serializedVersion: 3
   iconMap: {}
   executionOrder: {}
+  defineConstraints: []
   isPreloaded: 0
+  isOverridable: 0
+  isExplicitlyReferenced: 0
+  validateReferences: 1
   platformData:
     Any:
       enabled: 1
